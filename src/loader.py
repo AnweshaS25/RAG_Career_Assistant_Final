@@ -1,4 +1,5 @@
 from langchain_community.document_loaders import PyPDFLoader
+# from src.config import DATA_FOLDER
 
 
 def load_pdfs(pdf_paths):
